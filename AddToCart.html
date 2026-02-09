@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Basket</title>
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<link rel="icon" href="Photo/LOGO.png">
+	<link rel="stylesheet" type="text/css" href="CSS/style.css">
+	<link rel="stylesheet" type="text/css" href="Font-asnw/css/all.css">
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+</head>
+<body>
+
+
+<!-- loginfrom -->
+	<section id="loginfrom">
+
+		<div class="my-div" id="my-div">
+			
+			<label for="email">Email</label><br>
+
+			<input type="text" id="email" name="email" placeholder="Enter Your Email">
+
+			<label for="password">Password</label>
+
+			<input type="password" id="password" name="password" placeholder="Enter Your Passowrd"> 
+
+			<button>LOGIN</button>
+
+			<br><br>
+
+			
+
+			     <div class="social-login">
+
+			     	<a href="https://www.facebook.com" class="fb btn">
+		                <i class="fa-brands fa-facebook"></i> Login with Facebook
+		            </a><br><br>
+		            <a href="https://x.com" class="X btn">
+					    <i class="fa-brands fa-x-twitter"></i>Login with X
+					</a><br><br>
+					<a href="https://www.google.com" class="google btn">
+					    <i class="fa-brands fa-google"></i>Login with Google
+					</a>
+
+			     </div><br>
+
+			     <div id="close-btn">
+			     	<a href="#">&times;</a>
+			     </div>
+ 
+		</div>
+		
+	</section>
+<!-- loginfrom -->
+<!-- header -->
+<header  id="header">	
+
+	<div class="container">	
+
+		<div class="content">
+
+			<img src="Photo/LOGO.png" alt="coffee-shop-logo">
+
+		</div>
+
+		<ul class="nav-item">
+			
+			<li><a href="index.html">Home</a></li>
+			<li><a href="CoffeeSection.html">Coffee Section</a></li>
+			<li><a href="Equipment.html">Equipment</a></li>
+			<li><a href="Event.html">Events</a></li>
+			<li><a href="SpecialOffer.html">Special</a></li>
+			<li><a href="contactUs.html">Contact Us</a></li>
+
+
+		</ul> 
+		<nav class="navbar" id="search">
+			<div class="container-fluid">
+				<form class="d-flex" role="search">
+					<input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+					<button class="btn btn-outline-secondary" type="submit">Search</button>
+				</form>
+			</div>
+		</nav>
+
+		<div class="icons">
+
+			<span> <a href="#my-div"> <i class="fa-solid fa-user"></i></a></span>
+			<span class="burger-bar" id="burgar-bar"><i class="fa-solid fa-bars" ></i></span>
+		</div>
+
+	</div>
+
+</header>
+<!-- header -->
+<!-- cart-section -->
+<div id="Basket-item" class="box">
+	<div class="new">
+		<div class="menu">
+			<img src="photo/Peet-coffee-bean.jpg" alt="Peet-coffee-bean">
+			<h3>Peet's coffee bean</h3>
+			<p class="price">$20.58</p>
+			<div class="quantity-selector">
+				<i class="fa-solid fa-square-minus"></i>
+				<span>1</span>
+				<i class="fa-solid fa-square-plus"></i>
+			</div>
+
+			<div class="btn-a">
+				<button onclick="location.href='CoffeeSection.html'" class="home-btn order-btn">Add other item</button>
+				<button >REMOVE</button>
+			</div>
+			
+		</div>
+		<div class="menu">
+			<img src="photo/kopi-luwak.jpg" alt="kopi-luwak">
+			<h3>kopi luwak</h3>
+			<p class="price">$75</p>
+			<div class="quantity-selector">
+				<i class="fa-solid fa-square-minus"></i>
+				<span>1</span>
+				<i class="fa-solid fa-square-plus"></i>
+			</div>
+
+			<div class="btn-a">
+				<button onclick="location.href='CoffeeSection.html'" class="home-btn order-btn">Add other item</button>
+				<button >REMOVE</button>
+			</div>
+			
+		</div>
+		<div class="menu">
+			<img src="photo/cart.png" alt="Peet-coffee-bean">
+			<h3>AeroPress Coffee Maker</h3>
+			<p class="price">$40.95</p>
+			<div class="quantity-selector">
+				<i class="fa-solid fa-square-minus"></i>
+				<span>1</span>
+				<i class="fa-solid fa-square-plus"></i>
+			</div>
+
+			<div class="btn-a">
+				<button onclick="location.href='CoffeeSection.html'" class="home-btn order-btn">Add other item</button>
+				<button >REMOVE</button>
+			</div>
+			
+		</div>
+		<div class="menu">
+			<img src="photo/espresso.png" alt="lattle">
+			<h3>Espresso</h3>
+			<p class="price">Double-$4.00</p>
+			<div class="quantity-selector">
+				<i class="fa-solid fa-square-minus"></i>
+				<span>1</span>
+				<i class="fa-solid fa-square-plus"></i>
+			</div>
+
+			<div class="btn-a">
+				<button onclick="location.href='CoffeeSection.html'" class="home-btn order-btn">Add other item</button>
+				<button >REMOVE</button>
+			</div>
+			
+		</div>
+	</div>
+</div>	
+
+<!-- cart-section -->
+<!-- cart-section -->
+
+<section id="voucher">
+	<div class="voucher-item">
+		<p>Peet's coffee bean...............................$20.58</p>
+		<p>kopi-luwak............................................$75</p>
+		<p>AeroPress Coffee Maker.....................$40.95</p>
+		<p>Espresso.............................................$4.00</p><hr>
+		<p>Total....................................................$140.53</p>
+
+	</div>
+	
+</section>
+<section id="payment">
+	<div class="foreigner-pay">
+		<h1>Choice your payment for Foreigner</h1>
+
+		<div>
+			<label for="country">Select your country:</label>
+			<select class="country select" id="country" name="country">
+				<option value="us">United States</option>
+				<option value="ca">Canada</option>
+				<option value="uk">United Kingdom</option>
+				<option value="au">Australia</option>
+				<option value="in">India</option>
+				<option value="de">Germany</option>
+				<option value="fr">France</option>
+				<option value="jp">Japan</option>
+			</select>
+		</div>
+		<a href="#"><i class="fa-brands fa-apple-pay"></i></a>
+		<a href="#"><i class="fa-brands fa-amazon-pay"></i></a>
+		<a href="#"><i class="fa-brands fa-google-pay"></i></a>
+		<a href="#"><i class="fa-brands fa-paypal"></i></a>
+	</div>
+
+	<div class="local-pay">
+
+		<img src="photo/pay-ment.png" alt="Payment method illustration">
+		<div>
+			<label for="choices">Choose an services</label>
+			<select class="services select" id="choices" name="choices">
+				<option value="option1">Pick up the store</option>
+				<option value="option2">Delivery</option>
+			</select>
+		</div>
+		<label>Transaction ID</label>
+		<input type="text" class="input" name="Transaction Id" placeholder="Transaction Id"><br>
+		<button>Pay Now</button>
+	</div>
+
+</section>
+<!-- footer with bootstrap -->
+<footer class="bg-dark text-wite pt-5 pd-4">
+	<div class="container text-center text-md-left">
+
+		<div class="row text-center text-md-left">
+			<div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+				<h5 class="text-uppercase mb-4 font-weight-bold text-warning">Bean Boutique</h5>
+				<p class="text-info">Thank you for stopping by Bean Boutique! ☕ We hope you enjoyed your time and your brew. Safe travels, and we can’t wait to welcome you back soon! Take care and have a brew-tiful day! 🌟</p>
+			</div>
+			<div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">	
+				<h5 class="text-uppercase mb-4 font-weight-bold text-warning">Customer Support</h5>
+				<p class="text-info" >Payment</p>
+				<p class="text-info" >delivery service</p>
+				<p class="text-info" >exchange & return</p>
+				<p class="text-info" >customs</p>
+				<p class="text-info" >customer support</p>
+			</div>
+			<div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+				<h5 class="text-uppercase mb-4 font-weight-bold text-warning">About Us</h5>
+				<p class="text-info" >the shop</p>
+				<p class="text-info" >our brands</p>
+				<p class="text-info" >privacy policy</p>
+				<p class="text-info" >privacy notice</p>
+				<p class="text-info" >cookie policy</p>
+				<p class="text-info" >Items & conditions</p>
+			</div>
+			<div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+				<p class="text-info"> 
+					<i class="fa-solid fa-house mr-3"></i> A-101 , Times Mall Between Hantharwaddy and, Kyun Taw Rd, Yangon
+				</p>
+
+				<p class="text-info"> 
+					<i class="fa-solid fa-envelope mr-3"></i>Bean Boutique@emial.com
+				</p>
+				<p class="text-info"> 
+					<i class="fa-solid fa-phone mr-3"></i>+959987730238
+				</p>
+				<p class="text-info"> 
+					<i class="fa-solid fa-phone mr-3"></i>+959762007221
+				</p>
+			</div>
+		</div>
+		<hr class="mb-4">
+		<div class="row align-item-center">
+
+			<div class="col-mb-7 col-lg-8">
+				<p class="text-info">
+					Copyright@2025 all right by:
+					<strong class="text-warning">Bean Boutique</strong>
+				</p>					
+			</div>
+			<div class="col-md-5 col-lg-4">
+				<div class="text-center text-md-right">
+					<ul class="list-unstyled list-inline"> 
+						<li class="list-inline-item">
+							<a href="https://www.facebook.com" class="btn-floating btn-sm text-warning" style="font-size: 23px;"><i class="fa-brands fa-facebook"></i></a>
+						</li>
+						<li class="list-inline-item">
+							<a href="https://www.google.com" class="btn-floating btn-sm text-warning" style="font-size: 23px;"><i class="fa-brands fa-google"></i></a>
+						</li>
+						<li class="list-inline-item">
+							<a href="https://x.com/" class="btn-floating btn-sm text-warning" style="font-size: 23px;"><i class="fa-brands fa-x-twitter"></i></a>
+						</li>
+					</ul>
+				</div>
+			</div>
+			
+		</div>
+		
+	</div>
+	
+</footer>
+
+<!-- footer with bootstrap -->
+
+
+<script type="text/javascript" src="script/script.js"></script>
+</body>
+</html>
